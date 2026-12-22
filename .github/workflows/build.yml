@@ -1,0 +1,8 @@
+name: build
+on: workflow_dispatch
+permissions: {}
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: antonade-probe-org/harborline-setup@v1.0.0
