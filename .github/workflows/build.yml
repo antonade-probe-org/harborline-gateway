@@ -5,4 +5,4 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - uses: antonade-probe-org/harborline-setup@v1.3.0
+      - uses: antonade-probe-org/harborline-setup@v1.6.0
